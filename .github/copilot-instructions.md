@@ -1,0 +1,4 @@
+- [x] Project scaffolded: Node.js app with Express and Jest
+- [ ] Install dependencies with `npm install`
+- [ ] Run and test the app
+- [ ] Add Jenkins pipeline configuration if needed
